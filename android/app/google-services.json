@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609326187246",
+    "project_id": "nortri-d0bc9",
+    "storage_bucket": "nortri-d0bc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609326187246:android:a46e406b1dc38d7ff229ff",
+        "android_client_info": {
+          "package_name": "com.example.nortri_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoXdj8wRq-JLUdtiKpfJpVvvpxoTC9xHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
